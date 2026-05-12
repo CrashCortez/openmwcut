@@ -1,0 +1,2 @@
+# openmwcut
+openmw cutsceens
